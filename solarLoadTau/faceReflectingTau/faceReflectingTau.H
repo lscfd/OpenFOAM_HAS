@@ -54,7 +54,7 @@ namespace Foam
 {
 
 /*---------------------------------------------------------------------------*\
-                        Class faceReflecting Declaration
+                        Class faceReflectingTau Declaration
 \*---------------------------------------------------------------------------*/
 
 class faceReflectingTau
